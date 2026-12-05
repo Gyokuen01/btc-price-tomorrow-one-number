@@ -27,7 +27,7 @@ node main.ts
 
 No dependencies, Node >= 22. Writes the entry text to `/output/entry.txt`
 (`./output/entry.txt` as a local fallback) and prints it. The entry is
-187 characters, inside the 1–280 character gate, with exactly one price.
+181 characters, inside the 1–280 character gate, with exactly one price.
 
 ## License
 
