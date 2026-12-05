@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one exact Bitcoin price in USD plus one sentence of reasoning","engines":{"node":">=22"},"license":"MIT","name":"btc-price-tomorrow-one-number","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
